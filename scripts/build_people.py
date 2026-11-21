@@ -37,6 +37,9 @@ def links_html(p):
     if p.get("orcid"):
         o = html.escape(p["orcid"])
         out.append('<a href="https://orcid.org/%s" rel="noopener">orcid</a>' % o)
+    if p.get("cv"):
+        # Served from the repo, so the link is relative and survives a domain move.
+        out.append('<a href="%s" rel="noopener">cv (pdf)</a>' % html.escape(p["cv"]))
     return '<p class="person-links">%s</p>' % " ".join(out) if out else ""
 
 
