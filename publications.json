@@ -1,31 +1,32 @@
 {
   "source": "PubMed",
   "query": "Jenkins NDM[Author]",
-  "generated": "2026-11-01",
+  "generated": "2026-12-01",
   "count": 114,
   "records": [
     {
       "pmid": "42932972",
       "doi": "10.1152/ajpheart.90247.2026",
       "pmc": null,
-      "title": "Adverse childhood family environment is associated with altered cardiovascular regulation during exercise: the CARDIA Study",
+      "title": "Adverse childhood family environment is associated with altered cardiovascular regulation during exercise: the CARDIA study",
       "authors": [
         "Jenkins NDM",
         "Robinson AT",
         "Hornikel B",
         "Whitaker KM",
         "Jacobs DR",
-        "Kershaw K",
-        "Gabriel KP"
+        "Kershaw KN",
+        "Pettee Gabriel K"
       ],
       "journal": "Am J Physiol Heart Circ Physiol",
       "year": 2026,
-      "volume": null,
-      "issue": null,
-      "pages": null,
+      "volume": "331",
+      "issue": "5",
+      "pages": "H1966-H1978",
       "group": "article",
       "article_types": [
-        "Journal Article"
+        "Journal Article",
+        "Multicenter Study"
       ]
     },
     {
@@ -1422,7 +1423,7 @@
       "pmid": "30267546",
       "doi": "10.1113/EP087145",
       "pmc": null,
-      "title": "Genetic variant in the β2-adrenergic receptor (Arg16Gly) influences fat-free mass, muscle strength and motor unit behaviour in young men",
+      "title": "Genetic variant in the β2 -adrenergic receptor (Arg16Gly) influences fat-free mass, muscle strength and motor unit behaviour in young men",
       "authors": [
         "Jenkins NDM",
         "Colquhoun RJ",
