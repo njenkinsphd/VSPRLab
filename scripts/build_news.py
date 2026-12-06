@@ -36,8 +36,7 @@ def label_for(item):
     publications.json carries no month."""
     if item["kind"] == "paper":
         return str(item["year"])
-    d = item["date"]                      # YYYY-MM-DD
-    y, m, _ = d.split("-")
+    y, m = item["date"].split("-")[:2]    # YYYY-MM or YYYY-MM-DD
     return "%s %s" % (MONTHS[int(m) - 1], y)
 
 
@@ -46,7 +45,9 @@ def sort_key(item):
     # end of its year rather than pretending to a date it does not have.
     if item["kind"] == "paper":
         return (-item["year"], 0, 0)
-    y, m, d = (int(x) for x in item["date"].split("-"))
+    parts = [int(x) for x in item["date"].split("-")]
+    y, m = parts[0], parts[1]
+    d = parts[2] if len(parts) > 2 else 0
     return (-y, -m, -d)
 
 
@@ -104,7 +105,7 @@ def main():
     ap.add_argument("--page", default="index.html")
     ap.add_argument("--papers", type=int, default=4,
                     help="how many recent papers to pull in")
-    ap.add_argument("--total", type=int, default=6,
+    ap.add_argument("--total", type=int, default=7,
                     help="how many items to show in all")
     args = ap.parse_args()
 
