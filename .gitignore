@@ -31,3 +31,6 @@ Manu Headshot*
 
 # Files the Claude desktop app drops here; not part of the site
 Claude outputs/
+
+# Working file from scripts/cv_news.py, reviewed by hand, never published
+news-candidates.md

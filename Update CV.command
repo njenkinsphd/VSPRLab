@@ -158,6 +158,14 @@ git add "$DEST" "$MARKER"           || die "git add failed"
 STAMP=$(date '+%B %-d, %Y')
 git commit -q -m "Update published CV ($STAMP)" || die "git commit failed"
 
+# Surface anything newly added to the CV that might belong in the news feed.
+# This only proposes; it never edits news.json or publishes anything.
+if [ "$SRC_IS_PDF" = no ]; then
+    echo
+    bold "Checking the CV for anything worth posting as news"
+    python3 scripts/cv_news.py "$SRC" || true
+fi
+
 echo
 grn "Committed: $(git log --oneline -1)"
 echo
