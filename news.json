@@ -1,0 +1,4 @@
+{
+  "note": "Hand-written lab news. Recent papers are pulled automatically from publications.json by scripts/build_news.py, so this file only needs the things PubMed cannot know: awards, fellowships, new grants, people joining or defending, talks. Newest first is not required; the build sorts by date. Date format YYYY-MM-DD. 'url' is optional.",
+  "items": []
+}
