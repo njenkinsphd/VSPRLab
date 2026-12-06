@@ -16,6 +16,7 @@ the environment to use a key. Requests are batched and paced accordingly.
 import argparse
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -102,7 +103,12 @@ def _rich_text(node, path):
     el = node.find(path)
     if el is None:
         return None
-    joined = "".join(el.itertext()).strip()
+    joined = " ".join("".join(el.itertext()).split())
+    # A subscript or superscript often leaves a space against the text that
+    # follows it, so PubMed renders "\u03b2<sub>2</sub>-adrenergic" as
+    # "\u03b2\u200b2 -adrenergic". Close that gap, but only after a digit, so
+    # ordinary hyphenated prose is untouched.
+    joined = re.sub(r"(\d)\s+-(?=\w)", r"\1-", joined)
     return joined or None
 
 
