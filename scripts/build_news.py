@@ -36,6 +36,10 @@ def label_for(item):
     publications.json carries no month."""
     if item["kind"] == "paper":
         return str(item["year"])
+    # An item can override the label when a month is the wrong unit, for
+    # example a student who joined in a semester rather than on a date.
+    if item.get("label"):
+        return item["label"]
     y, m = item["date"].split("-")[:2]    # YYYY-MM or YYYY-MM-DD
     return "%s %s" % (MONTHS[int(m) - 1], y)
 
@@ -105,7 +109,7 @@ def main():
     ap.add_argument("--page", default="index.html")
     ap.add_argument("--papers", type=int, default=4,
                     help="how many recent papers to pull in")
-    ap.add_argument("--total", type=int, default=7,
+    ap.add_argument("--total", type=int, default=8,
                     help="how many items to show in all")
     args = ap.parse_args()
 

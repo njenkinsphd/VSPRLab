@@ -1,5 +1,5 @@
 {
-  "note": "Hand-written lab news. Recent papers are pulled automatically from publications.json by scripts/build_news.py, so this file only needs what PubMed cannot know: awards, fellowships, new grants, people joining or defending, talks, press. Date is YYYY-MM or YYYY-MM-DD; use YYYY-MM when only the month is known. 'url' is optional and may be an internal page. Order does not matter, the build sorts by date.",
+  "note": "Hand-written lab news. Recent papers are pulled automatically from publications.json by scripts/build_news.py, so this file only needs what PubMed cannot know: awards, fellowships, new grants, people joining or defending, talks, press. Date is YYYY-MM or YYYY-MM-DD; use YYYY-MM when only the month is known. 'label' is optional and overrides the date shown, for cases like a semester. 'url' is optional and may be an internal page. Order does not matter, the build sorts by date.",
   "items": [
     {
       "date": "2026-12",
@@ -8,13 +8,19 @@
     },
     {
       "date": "2026-07",
-      "text": "Nathaniel Jenkins wrote the Last Word column in The Physiologist Magazine, on what distance running taught him about building a research program.",
+      "text": "Jenkins wrote the Last Word column in The Physiologist Magazine, on what distance running taught him about building a research program.",
       "url": "https://www.physiology.org/publications/news/the-physiologist-magazine/last-word/what-running-taught-this-researcher-about-building-a-research-career"
     },
     {
       "date": "2026-07-01",
-      "text": "The VSPR Lab opened at the University of Wisconsin-Madison, with appointments in Kinesiology and Population Health Sciences. Our space in the Service Memorial Institute is being renovated into two adjoining suites for human vascular studies and sample processing.",
+      "text": "The VSPR Lab opened at the University of Wisconsin-Madison, with appointments in Kinesiology and Population Health Sciences. Gavin Power, Manoela Lima Oliveira, Kylee West, and Laura Schwager moved with the lab. Our space in the Service Memorial Institute is being renovated into two adjoining suites for human vascular studies and sample processing.",
       "url": "lab.html"
+    },
+    {
+      "date": "2026-09",
+      "label": "Fall 2026",
+      "text": "Sequoia Ernst joined the lab as a master's student in the Exercise Physiology track.",
+      "url": "people.html"
     }
   ]
 }
