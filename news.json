@@ -1,10 +1,19 @@
 {
-  "note": "Hand-written lab news. Recent papers are pulled automatically from publications.json by scripts/build_news.py, so this file only needs what PubMed cannot know: awards, fellowships, new grants, people joining or defending, talks, press. Date is YYYY-MM or YYYY-MM-DD; use YYYY-MM when only the month is known. 'label' is optional and overrides the date shown, for cases like a semester. 'url' is optional and may be an internal page. Order does not matter, the build sorts by date.",
+  "note": "Hand-written lab news. Recent papers are pulled automatically from publications.json by scripts/build_news.py, so this file only needs what PubMed cannot know: awards, fellowships, new grants, people joining or defending, talks, press. Date is YYYY-MM or YYYY-MM-DD; use YYYY-MM when only the month is known. 'label' is optional and overrides the date shown, for cases like a semester. 'links' is a list of {label, url} for several links; 'url' alone is shorthand for one. Either is optional and may be an internal page. Order does not matter, the build sorts by date.",
   "items": [
     {
       "date": "2026-12",
-      "text": "Our CARDIA paper on adverse childhood family environment and cardiovascular regulation during exercise was selected for APSselect, a collection the American Physiological Society uses to showcase some of the best recently published work in physiology.",
-      "url": "https://doi.org/10.1152/ajpheart.90247.2026"
+      "text": "The American Physiological Society selected our CARDIA paper on adverse childhood family environment and cardiovascular regulation during exercise for APSselect, recognizing it for distinction in scholarship in the American Journal of Physiology-Heart and Circulatory Physiology. APSselect showcases some of the best recently published work in physiology.",
+      "links": [
+        {
+          "label": "certificate",
+          "url": "Media/apsselect-2026.pdf"
+        },
+        {
+          "label": "paper",
+          "url": "https://doi.org/10.1152/ajpheart.90247.2026"
+        }
+      ]
     },
     {
       "date": "2026-07",

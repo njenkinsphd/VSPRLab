@@ -67,9 +67,14 @@ def item_html(item):
                 '        <p class="news-text">%s %s</p>\n'
                 '      </li>' % (label, body, meta))
     text = html.escape(item["text"])
-    if item.get("url"):
-        text = '%s <a href="%s" rel="noopener">more</a>' % (
-            text, html.escape(item["url"]))
+    # "links" is a list of {label, url}; "url" alone is the one-link shorthand.
+    links = item.get("links") or ([{"label": "more", "url": item["url"]}]
+                                  if item.get("url") else [])
+    if links:
+        rendered = " ".join(
+            '<a href="%s" rel="noopener">%s</a>'
+            % (html.escape(l["url"]), html.escape(l["label"])) for l in links)
+        text = "%s <span class=\"news-links\">%s</span>" % (text, rendered)
     return ('      <li class="news-item">\n'
             '        <p class="news-date">%s</p>\n'
             '        <p class="news-text">%s</p>\n'
@@ -123,7 +128,7 @@ def main():
         START,
         '  <section class="news" id="news">',
         '    <div class="news-inner">',
-        '      <p class="news-label">Recent</p>',
+        '      <p class="news-label">Recent News</p>',
         '      <ul class="news-list">',
         "\n".join(item_html(i) for i in items),
         '      </ul>',
