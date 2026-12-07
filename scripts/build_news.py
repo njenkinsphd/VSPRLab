@@ -114,7 +114,7 @@ def main():
     ap.add_argument("--page", default="index.html")
     ap.add_argument("--papers", type=int, default=4,
                     help="how many recent papers to pull in")
-    ap.add_argument("--total", type=int, default=8,
+    ap.add_argument("--total", type=int, default=9,
                     help="how many items to show in all")
     args = ap.parse_args()
 

@@ -30,6 +30,16 @@
       "label": "Fall 2026",
       "text": "Sequoia Ernst joined the lab as a master's student in the Exercise Physiology track.",
       "url": "people.html"
+    },
+    {
+      "date": "2026-09-01",
+      "text": "Gavin Power was selected for a postdoctoral slot on the Training Program in Translational Cardiovascular Science, an NIH T32 at UW-Madison, beginning with the 2026-27 cohort.",
+      "links": [
+        {
+          "label": "program",
+          "url": "https://www.medicine.wisc.edu/cardiovascular-medicine/training-program-translational-cardiovascular-science-t32"
+        }
+      ]
     }
   ]
 }
