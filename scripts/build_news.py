@@ -81,14 +81,17 @@ def item_html(item):
             '      </li>' % (label, text))
 
 
-def collect(news_file, pubs_file, papers, total):
+def collect(news_file, pubs_file, papers, notes):
     items = []
 
     manual = load(news_file, {"items": []}) or {"items": []}
+    written = []
     for m in manual.get("items", []):
         if not m.get("date") or not m.get("text"):
             continue
-        items.append({"kind": "note", **m})
+        written.append({"kind": "note", **m})
+    written.sort(key=sort_key)
+    items.extend(written[:notes])
 
     pubs = load(pubs_file)
     if pubs:
@@ -104,7 +107,7 @@ def collect(news_file, pubs_file, papers, total):
                           "journal": r["journal"], "url": url})
 
     items.sort(key=sort_key)
-    return items[:total]
+    return items
 
 
 def main():
@@ -114,11 +117,11 @@ def main():
     ap.add_argument("--page", default="index.html")
     ap.add_argument("--papers", type=int, default=4,
                     help="how many recent papers to pull in")
-    ap.add_argument("--total", type=int, default=9,
-                    help="how many items to show in all")
+    ap.add_argument("--notes", type=int, default=8,
+                    help="how many hand-written items to show")
     args = ap.parse_args()
 
-    items = collect(args.news, args.pubs, args.papers, args.total)
+    items = collect(args.news, args.pubs, args.papers, args.notes)
     if not items:
         print("no news items and no publications, refusing to write an empty block",
               file=sys.stderr)
