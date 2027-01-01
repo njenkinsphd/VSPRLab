@@ -1,13 +1,13 @@
 {
   "source": "PubMed",
   "query": "Jenkins NDM[Author]",
-  "generated": "2026-12-01",
+  "generated": "2027-01-01",
   "count": 114,
   "records": [
     {
       "pmid": "42932972",
       "doi": "10.1152/ajpheart.90247.2026",
-      "pmc": null,
+      "pmc": "PMC13819800",
       "title": "Adverse childhood family environment is associated with altered cardiovascular regulation during exercise: the CARDIA study",
       "authors": [
         "Jenkins NDM",
